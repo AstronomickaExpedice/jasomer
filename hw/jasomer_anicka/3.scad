@@ -1,4 +1,3 @@
-
 difference() {
     cube([56, 56, 20], center = true);
     translate([0, 0, -1.7])
